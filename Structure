@@ -1,0 +1,19 @@
+project-root/
+│
+├── index.html             (Landing Page)
+├── attendance.html        (Attendance Page)
+├── login.html             (Login Page)
+├── teacher_dashboard.html (Teacher Dashboard - Placeholder)
+├── hod_dashboard.html     (HOD Dashboard - Placeholder)
+│
+├── css/
+│   └── style.css          (Optional: Additional Custom Styles)
+│
+├── js/
+│   ├── main.js            (JavaScript Logic)
+│   └── auth.js            (Authentication Logic)
+│
+└── php/
+    ├── db_connection.php  (Centralized Database Connection)
+    ├── fetch_data.php     (Fetch Attendance Data)
+    └── authenticate.php   (Authentication Script)

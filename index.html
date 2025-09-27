@@ -1,0 +1,119 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attendance Management System</title>
+    <link rel="preload" href="Assets/bg-img.jpg" as="image" />
+    <!-- Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    />
+    <!-- font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!-- tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section
+      style="background-image: url('Assets/bg-img.jpg')"
+      class="px-10 md:px-14 lg:px-20 pt-14 md:pt-20 h-screen w-full flex flex-col-reverse md:flex-row md:justify-between justify-end bg-cover bg-center bg-zinc-900/90 bg-blend-overlay"
+    >
+      <div class="pt-4 md:pt-32 md:pr-20 text-center md:text-left">
+        <h1
+          id="main-heading"
+          class="outfit text-xl md:text-3xl lg:text-5xl font-semibold text-blue-700 mb-2"
+        >
+          Welcome to NUML Attendance Management System
+        </h1>
+        <h4 id="sub-heading" class="outfit text-zinc-500 text-base md:text-xl mb-4">
+          Your Gateway to Accurate and Efficient Attendance Management
+        </h4>
+        <p id="text-para" class="outfit text-zinc-200 text-sm md:text-lg my-5">
+          Efficiently manage and monitor attendance records with our
+          user-friendly system. Designed for accuracy and simplicity, our
+          platform ensures seamless access to attendance data, making it easier
+          for teachers, HODs, and students to stay updated. Empower your
+          institution with the power of digital attendance.
+        </p>
+        <!-- Buttons -->
+        <div
+          class="text-zinc-300 font-semibold text-center flex flex-col sm:flex-row items-center md:justify-normal justify-center"
+        >
+          <a
+            href="attendance.php"
+            class="outfit btn bg-blue-700 rounded-full text-lg py-2 px-5 mb-4 sm:mb-0 sm:mr-5 hover:bg-blue-900"
+          >
+            Attendance Records
+          </a>
+          <a
+            href="login.php"
+            class="outfit btn bg-green-500 rounded-full text-lg py-2 px-5 hover:bg-green-700"
+          >
+            Faculty Login
+          </a>
+        </div>
+      </div>
+      <div class="md:flex md:pr-12 md:pt-12 mx-auto">
+        <div
+          id="logo"
+          class="w-[200px] sm:w-[200px] md:w-[300px] h-[200px] sm:h-[300px] md:h-[400px] relative flex justify-center items-center m-3"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+          <div class="w-[100px] sm:w-[130px] md:w-[240px] lg:w-[300px] p-5">
+            <img
+              src="Assets/numl [Converted].png"
+              alt="NUML University Logo"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer
+      class="absolute bottom-0 px-6 sm:px-10 md:px-20 w-full py-4 text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center space-y-2 md:space-y-0"
+    >
+      <p class="outfit text-center md:text-left outfit">
+        © 2024 Attendance Management System. All rights reserved.
+      </p>
+      <div class="flex gap-4 text-xl">
+        <a
+          href="https://web.facebook.com/numlhyderabad"
+          class="transition-all hover:scale-125"
+        >
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a
+          href="mailto:info@numl.edu.pk"
+          class="transition-all hover:scale-125"
+        >
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a
+          href="https://www.numl.edu.pk/"
+          class="transition-all hover:scale-125"
+        >
+          <i class="fa-solid fa-globe"></i>
+        </a>
+      </div>
+    </footer>
+
+    <!-- GSAP -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- main js file -->
+    <script src="js/index.js"></script>
+  </body>
+</html>
